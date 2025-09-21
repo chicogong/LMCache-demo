@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Cache and logs
+*.log
+.cache/
+.pytest_cache/
+
+# Output files
+*.png
+*.json
+benchmark_results/
+performance_report.json
+performance_comparison.png
